@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hi , I'm Erick Fuentes </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
+<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" height="350" width="400"/></p>
 
 I am a junior frontend developer. I am expanding my knowledge in both front-end and back-end development, and I work as a data analyst and software developer at a company that create innovative solutions. I love to learn and build something new, productive, innovative and creative.
 - 🌱 I’m currently learning ...
